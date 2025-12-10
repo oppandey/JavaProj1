@@ -1,6 +1,9 @@
 # Banking Application
 
 A comprehensive Java Banking Application for managing different types of bank accounts with validation, interest calculation, and transaction management.
+A comprehensive Java Banking Application for managing different types of bank accounts with validation, interest calculation, and transaction management.
+A comprehensive Java Banking Application for managing different types of bank accounts with validation, interest calculation, and transaction management.
+A comprehensive Java Banking Application for managing different types of bank accounts with validation, interest calculation, and transaction management.
 
 ## Project Structure
 
